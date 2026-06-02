@@ -1,16 +1,11 @@
-# URL Shortner
+A simple URL shortening service that takes in a valid URL and returns a shortend URL, redirecting the user to the original URL.
 
-A simple URL shortening app built with Express and MongoDB.
+Also, keeps a track of total visits on the URL.
 
-## Features
+Routes
 
-- Create short URLs from long URLs
-- Store short URL data in MongoDB
-- Minimal API for URL shortening
+POST/URL - Generates a new short URL and returns the shortend URL.
 
-## Installation
+GET/:id - Redirects the user to the original URL.
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/yourusername/your-repo.git
-   cd "URL Shortner"
+GET/URL/analytics/:id - Returns the clicks for the provided short id.
